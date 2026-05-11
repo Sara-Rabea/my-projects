@@ -1,5 +1,7 @@
 # My Projects
-**I'm Sara ** *And This is my First Repo*
+
+**I'm Sara** 
+*And This is my First Repo*
 
 
 I'm ready to learn more about Front end development
@@ -13,5 +15,6 @@ I'm ready to learn more about Front end development
 -   Figma & UI/UX
 -   WordPress
 
-##Target:
+## Target:
+
 **front-end developer &   UI/UX designer**
